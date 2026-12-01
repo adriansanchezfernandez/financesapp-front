@@ -37,6 +37,14 @@ export const routes: Routes = [
           ),
         title: 'Editar movimiento',
       },
+      {
+        path: 'objetivos',
+        title: 'Objetivos de ahorro | FinancesApp',
+        loadComponent: () =>
+          import('./features/savings-goals/savings-goals').then(
+            (m) => m.SavingsGoals,
+          ),
+      },
     ],
   },
   {
