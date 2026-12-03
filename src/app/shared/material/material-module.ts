@@ -94,7 +94,9 @@ const MATERIAL_MODULES = [
   MatProgressBarModule,
 
   // Utilidades
-  MatChipsModule
+  MatChipsModule,
+
+  MatIconModule
 ];
 
 @NgModule({

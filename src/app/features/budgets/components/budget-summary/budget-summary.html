@@ -1,0 +1,33 @@
+<div class="budget-summary">
+
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>Presupuestado</mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <p>{{ totalBudget() }} €</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>Gastado</mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <p>{{ totalSpent() }} €</p>
+    </mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>Disponible</mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <p>{{ remaining() }} €</p>
+    </mat-card-content>
+  </mat-card>
+
+</div>

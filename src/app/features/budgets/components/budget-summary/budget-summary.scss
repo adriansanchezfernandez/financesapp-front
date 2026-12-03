@@ -1,0 +1,17 @@
+.budget-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+
+  p {
+    font-size: 24px;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 600px) {
+  .budget-summary {
+    grid-template-columns: 1fr;
+  }
+}
