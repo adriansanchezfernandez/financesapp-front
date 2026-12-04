@@ -1,0 +1,20 @@
+<div class="page-header">
+  <h1>Presupuestos mensuales</h1>
+
+  <button mat-flat-button (click)="openBudgetDialog()">
+    <mat-icon>add</mat-icon>
+    Nuevo presupuesto
+  </button>
+</div>
+
+<app-budget-summary
+  [totalBudget]="totalBudget()"
+  [totalSpent]="totalSpent()"
+  [remaining]="remaining()"
+/>
+
+<app-budget-table
+  [budgets]="budgets()"
+  (deleteBudget)="removeBudget($event)"
+  (editBudget)="openBudgetDialog($event)"
+/>

@@ -1,0 +1,25 @@
+@use '@angular/material' as mat;
+
+.table-container {
+  max-height: calc(100dvh - 410px);
+  overflow: auto;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.search-field {
+  width: 180px;
+  max-width: 100%;
+
+  @include mat.form-field-overrides((
+    container-height: 32px,
+    container-vertical-padding: 4px,
+    container-text-size: 13px
+  ));
+}

@@ -41,9 +41,13 @@ export const routes: Routes = [
         path: 'objetivos',
         title: 'Objetivos de ahorro | FinancesApp',
         loadComponent: () =>
-          import('./features/savings-goals/savings-goals').then(
-            (m) => m.SavingsGoals,
-          ),
+          import('./features/savings-goals/savings-goals').then((m) => m.SavingsGoals),
+      },
+      {
+        path: 'budgets',
+        title: 'Presupuestos',
+        loadComponent: () =>
+          import('./features/budgets/pages/budgets/budgets').then((m) => m.Budgets),
       },
     ],
   },
